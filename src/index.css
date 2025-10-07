@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CashControl Design System - Financial App Theme
+All colors MUST be HSL. Professional financial interface with trust-building blues and success greens.
+*/
+
+@layer base {
+  :root {
+    /* Core brand colors - Financial trust and growth */
+    --background: 250 100% 99%;
+    --foreground: 230 25% 10%;
+
+    /* Card system for financial data */
+    --card: 0 0% 100%;
+    --card-foreground: 230 25% 10%;
+    --card-hover: 210 25% 98%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 25% 10%;
+
+    /* Primary - Trust blue for financial actions */
+    --primary: 220 91% 55%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 220 91% 48%;
+    --primary-light: 220 100% 95%;
+
+    /* Secondary - Professional neutrals */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 230 25% 10%;
+    --secondary-hover: 220 14% 92%;
+
+    /* Success - Financial gains and positive metrics */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+    --success-light: 142 76% 95%;
+
+    /* Warning - Attention needed */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 98%;
+    --warning-light: 38 92% 95%;
+
+    /* Destructive - Losses and dangerous actions */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --destructive-light: 0 84% 95%;
+
+    /* Muted elements */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    /* Accent - Highlights and CTAs */
+    --accent: 220 14% 96%;
+    --accent-foreground: 230 25% 10%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 220 91% 55%;
+
+    /* Financial gradients for charts and highlights */
+    --gradient-primary: linear-gradient(135deg, hsl(220 91% 55%), hsl(220 91% 48%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 76% 30%));
+    --gradient-chart: linear-gradient(180deg, hsl(220 91% 55% / 0.1), hsl(220 91% 55% / 0));
+    
+    /* Shadows for depth and financial data presentation */
+    --shadow-sm: 0 1px 2px 0 hsl(220 13% 91% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(220 13% 91% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(220 13% 91% / 0.1);
+    --shadow-financial: 0 8px 32px hsl(220 91% 55% / 0.12);
+
+    /* Animations for smooth financial interactions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme - Professional and easy on the eyes for financial data */
+    --background: 230 25% 4%;
+    --foreground: 220 14% 96%;
+
+    --card: 230 25% 6%;
+    --card-foreground: 220 14% 96%;
+    --card-hover: 230 25% 8%;
+
+    --popover: 230 25% 6%;
+    --popover-foreground: 220 14% 96%;
+
+    /* Primary remains trust-building blue */
+    --primary: 220 91% 60%;
+    --primary-foreground: 230 25% 4%;
+    --primary-hover: 220 91% 55%;
+    --primary-light: 220 91% 12%;
+
+    --secondary: 230 25% 10%;
+    --secondary-foreground: 220 14% 96%;
+    --secondary-hover: 230 25% 12%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 230 25% 4%;
+    --success-light: 142 76% 10%;
+
+    --warning: 38 92% 55%;
+    --warning-foreground: 230 25% 4%;
+    --warning-light: 38 92% 12%;
+
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 230 25% 4%;
+    --destructive-light: 0 84% 12%;
+
+    --muted: 230 25% 10%;
+    --muted-foreground: 220 9% 65%;
+
+    --accent: 230 25% 10%;
+    --accent-foreground: 220 14% 96%;
+
+    --border: 230 25% 12%;
+    --input: 230 25% 12%;
+    --ring: 220 91% 60%;
+
+    /* Dark theme gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220 91% 60%), hsl(220 91% 55%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 45%), hsl(142 76% 40%));
+    --gradient-chart: linear-gradient(180deg, hsl(220 91% 60% / 0.2), hsl(220 91% 60% / 0));
+    
+    --shadow-sm: 0 1px 2px 0 hsl(230 25% 0% / 0.3);
+    --shadow-md: 0 4px 6px -1px hsl(230 25% 0% / 0.4);
+    --shadow-lg: 0 10px 15px -3px hsl(230 25% 0% / 0.4);
+    --shadow-financial: 0 8px 32px hsl(220 91% 60% / 0.25);
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
